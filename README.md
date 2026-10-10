@@ -1,20 +1,17 @@
-### Hello there 👋, I'm Brenovit...
+### Hello there 👋, I'm Breno..vit...
 
 <a href="https://sourcerer.io/brenovit"><img src="https://avatars0.githubusercontent.com/u/15836714?v=4" height="50px" width="50px" alt="Sourcerer"/></a>
 
-...a Software Engineer from <span>&#x1f1e7;&#x1f1f7;</span> living in <span>&#127475;&#127473;</span>/Utrecht
+...a Software Engineer with a decade of experience, originally from 🇧🇷 and currently based in 🇳🇱 Nederlands.
 
-- 🔭 I have experience with: Java/Kotlin, TypeScript, Mongo, Azure, Docker an much more.
-- 🌱 I’m currently learning BlockChain, GameDevelopment, Agentic AI
-- 💬 Ask me about anything... and I like software, animes, life, games, food
-- 📫 How to reach me: [![Linkedin Badge](https://img.shields.io/badge/-Breno_Nunes-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/breno-nunes/)](https://www.linkedin.com/in/breno-nunes/)
-- ⚡ Fun fact: I like coffe and I love tea
+- 🔭 **I have experience with:** Java/Kotlin, TypeScript, Node.js, SvelteKit, Angular, SQL/No-SQL databases, Docker, Azure, and automating Proxmox VE homelab deployments with Ansible.
+- 🛠️ **I’m currently building:** Self-hosted applications like an AI-powered workout coach, a voice-enabled career journal, browser-based games and a voice translation stream web app. 
+- 🌱 **I’m currently exploring:** Agentic AI development (OpenClaw, Hermes), AI-assisted coding workflows.
+- 💬 **Ask me about:** Software architecture, building your own Cloud (in your homelab), VR gaming, airsoft, or DIY handcrafting.
+- ⚡ **Fun fact:** I find peaceful walks near cemeteries highly relaxing.
 
-<a href="https://sourcerer.io/brenovit"><img src="https://img.shields.io/badge/Java-263%20commits-orange.svg" alt=""></a>
-<a href="https://sourcerer.io/brenovit"><img src="https://img.shields.io/badge/JavaScript-267%20commits-orange.svg" alt=""></a>
-<a href="https://sourcerer.io/brenovit"><img src="https://img.shields.io/badge/Dart-7%20commits-orange.svg" alt=""></a>
-<a href="https://sourcerer.io/brenovit"><img src="https://img.shields.io/badge/Ruby-18%20commits-orange.svg" alt=""></a>
+📫 **How to reach me:** [![Linkedin Badge](https://img.shields.io/badge/-Breno_Nunes-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/breno-nunes/)](https://www.linkedin.com/in/breno-nunes/)
 
-[![GitHub Stats](brenovit_card.png)]
+![GitHub Stats](brenovit_card.png)
 
-⭐️ From [brenovit](https://github.com/[brenovit])
+⭐️ From [brenovit](https://github.com/brenovit)
