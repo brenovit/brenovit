@@ -12,6 +12,8 @@
 
 📫 **How to reach me:** [![Linkedin Badge](https://img.shields.io/badge/-Breno_Nunes-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/breno-nunes/)](https://www.linkedin.com/in/breno-nunes/)
 
-![GitHub Stats](brenovit_card.png)
+![GitHub Stats Card](https://ghstats.dev/api/card?username=brenovit&theme=midnight_sakura&hide_title=true&hide=stars%2Cissues)
+
+![Top Languages](https://ghstats.dev/api/langs?username=brenovit)
 
 ⭐️ From [brenovit](https://github.com/brenovit)
